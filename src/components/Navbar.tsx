@@ -7,6 +7,7 @@ import { usePathname } from "next/navigation";
 import { useAuth } from "@/contexts/AuthContext";
 import LoginDialog from "./LoginDialog";
 import RegisterDialog from "./RegisterDialog";
+import Image from "next/image";
 
 export default function Navbar() {
   const pathname = usePathname();
@@ -36,18 +37,15 @@ export default function Navbar() {
     <nav className="w-full bg-[#0d1117] border-b border-[#1f2937]/50">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-8 py-3">
         <div className="flex items-center justify-between px-2 sm:px-10">
-          <Link href="/" className="flex items-center gap-2 sm:gap-2.5">
-            <div className="w-8 h-8 sm:w-9 sm:h-9 bg-yellow-500 rounded flex items-center justify-center">
-              <span className="text-lg sm:text-xl">👑</span>
-            </div>
-            <div className="flex flex-col leading-none">
-              <span className="text-yellow-400 font-bold text-sm sm:text-base tracking-wide">
-                IMPERIO ROYALE
-              </span>
-              <span className="text-blue-400 text-[9px] sm:text-[10px] font-bold tracking-wider hidden sm:block">
-                PORTAL DE LA COMUNIDAD
-              </span>
-            </div>
+          <Link href="/" className="flex items-center">
+            <Image 
+              src="/logo1.png" 
+              alt="Imperio Royale" 
+              width={180}
+              height={60}
+              className="h-10 sm:h-12 w-auto"
+              priority
+            />
           </Link>
 
           {/* Desktop Menu */}

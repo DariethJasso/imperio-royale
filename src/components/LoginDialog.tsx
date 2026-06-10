@@ -14,7 +14,7 @@ export default function LoginDialog({ onClose }: LoginDialogProps) {
   const [error, setError] = useState("");
   const { login } = useAuth();
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setError("");
 
@@ -23,11 +23,11 @@ export default function LoginDialog({ onClose }: LoginDialogProps) {
       return;
     }
 
-    const success = login(email, password);
-    if (success) {
+    const result = await login(email, password);
+    if (result.success) {
       onClose();
     } else {
-      setError("Email o contraseña incorrectos");
+      setError(result.error || "Email o contraseña incorrectos");
     }
   };
 

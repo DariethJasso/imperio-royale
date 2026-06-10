@@ -15,7 +15,7 @@ export default function RegisterDialog({ onClose }: RegisterDialogProps) {
   const [error, setError] = useState("");
   const { register } = useAuth();
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setError("");
 
@@ -29,11 +29,11 @@ export default function RegisterDialog({ onClose }: RegisterDialogProps) {
       return;
     }
 
-    const success = register(username, email, password);
-    if (success) {
+    const result = await register(username, email, password);
+    if (result.success) {
       onClose();
     } else {
-      setError("Este email ya está registrado");
+      setError(result.error || "Error al registrarse");
     }
   };
 
