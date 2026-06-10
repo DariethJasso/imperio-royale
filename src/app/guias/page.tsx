@@ -20,94 +20,112 @@ interface Guide {
 
 const guidesFallback: Guide[] = [
   {
-    id: 1,
+    id: "1",
     title: "Cómo defender en Clash Royale como un profesional",
     description: "Aprende las técnicas avanzadas de defensa que usan los mejores jugadores del mundo. Desde el uso eficiente del elixir hasta el posicionamiento perfecto de tropas.",
     image: "https://objetos-xlk.estaticos-marca.com/uploads/2025/12/02/692eb503ed9a6.jpeg",
     difficulty: "Avanzado",
     duration: "8 min",
-    steps: 5,
-    content: "La defensa es fundamental en Clash Royale. Dominar el arte de defender eficientemente te permitirá ganar más partidas y subir de copas rápidamente."
+    stepsCount: 5,
+    keyPoints: ["Posicionamiento estratégico", "Gestión de elixir", "Timing perfecto"],
+    tips: ["Practica en desafíos", "Observa replays de pros"],
+    createdAt: new Date().toISOString()
   },
   {
-    id: 2,
+    id: "2",
     title: "Gestión de elixir: La clave del éxito",
     description: "Domina el recurso más importante del juego. Aprende cuándo invertir, cuándo defender y cómo mantener ventaja de elixir sobre tu oponente.",
     image: "https://purewall.fr/wp-content/uploads/2025/10/Gemini_Generated_Image_k3pkklk3pkklk3pk-543532.webp",
     difficulty: "Intermedio",
     duration: "6 min",
-    steps: 4,
-    content: "El elixir es el recurso más valioso en Clash Royale. Saber administrarlo correctamente marca la diferencia entre victoria y derrota."
+    stepsCount: 4,
+    keyPoints: ["Conteo de elixir", "Ventaja de elixir", "Ciclo eficiente"],
+    tips: ["No gastes todo tu elixir", "Observa el elixir del oponente"],
+    createdAt: new Date().toISOString()
   },
   {
-    id: 3,
+    id: "3",
     title: "Contraataques efectivos: Timing perfecto",
     description: "Aprende a identificar el momento exacto para contraatacar. Convierte las defensas exitosas en ataques devastadores que tu oponente no podrá detener.",
     image: "https://objetos-xlk.estaticos-marca.com/uploads/2025/12/02/692eb57767c27.jpeg",
     difficulty: "Avanzado",
     duration: "7 min",
-    steps: 4,
-    content: "El contraataque es una de las mecánicas más poderosas del juego. Aprende a capitalizar las ventajas de elixir para presionar a tu oponente."
+    stepsCount: 4,
+    keyPoints: ["Timing de contraataque", "Ventaja de elixir", "Presión dual"],
+    tips: ["Contraataca cuando el oponente esté bajo de elixir", "Usa tropas sobrevivientes"],
+    createdAt: new Date().toISOString()
   },
   {
-    id: 4,
+    id: "4",
     title: "Construcción de mazos: Guía completa",
     description: "Crea mazos balanceados y efectivos. Entiende la importancia de las sinergias, curva de elixir y condiciones de victoria para dominar cualquier meta.",
     image: "https://objetos-xlk.estaticos-marca.com/uploads/2025/12/02/692eb503ed9a6.jpeg",
     difficulty: "Intermedio",
     duration: "10 min",
-    steps: 6,
-    content: "Construir un buen mazo requiere entender múltiples conceptos: sinergia de cartas, curva de elixir, condiciones de victoria y versatilidad defensiva."
+    stepsCount: 6,
+    keyPoints: ["Sinergia de cartas", "Curva de elixir", "Condición de victoria"],
+    tips: ["Balancea tu mazo", "Incluye hechizos"],
+    createdAt: new Date().toISOString()
   },
   {
-    id: 5,
+    id: "5",
     title: "Lectura del oponente: Anticipa sus jugadas",
     description: "Desarrolla la habilidad de predecir las cartas de tu oponente. Aprende a identificar patrones y tomar decisiones basadas en información incompleta.",
     image: "https://purewall.fr/wp-content/uploads/2025/10/Gemini_Generated_Image_k3pkklk3pkklk3pk-543532.webp",
     difficulty: "Avanzado",
     duration: "9 min",
-    steps: 5,
-    content: "Leer al oponente es una habilidad avanzada que separa a los buenos jugadores de los grandes. Aprende a anticipar jugadas y preparar respuestas."
+    stepsCount: 5,
+    keyPoints: ["Identificar patrones", "Predecir jugadas", "Adaptación rápida"],
+    tips: ["Observa el ciclo del oponente", "Anota sus cartas"],
+    createdAt: new Date().toISOString()
   },
   {
-    id: 6,
+    id: "6",
     title: "Posicionamiento de tropas: Maximiza tu defensa",
     description: "El posicionamiento correcto puede hacer que una defensa débil sea impenetrable. Aprende dónde colocar cada tropa para obtener el máximo valor.",
     image: "https://objetos-xlk.estaticos-marca.com/uploads/2025/12/02/692eb57767c27.jpeg",
     difficulty: "Intermedio",
     duration: "5 min",
-    steps: 3,
-    content: "El posicionamiento es crucial en Clash Royale. Un tile de diferencia puede cambiar completamente el resultado de una batalla."
+    stepsCount: 3,
+    keyPoints: ["Tiles críticos", "Rango de torres", "Kiting efectivo"],
+    tips: ["Practica posicionamientos", "Usa el centro"],
+    createdAt: new Date().toISOString()
   },
   {
-    id: 7,
+    id: "7",
     title: "Presión dual: Ataca en ambos carriles",
     description: "Aprende a dividir la atención de tu oponente atacando en ambos carriles. Esta técnica avanzada es devastadora cuando se ejecuta correctamente.",
     image: "https://objetos-xlk.estaticos-marca.com/uploads/2025/12/02/692eb503ed9a6.jpeg",
     difficulty: "Avanzado",
     duration: "6 min",
-    steps: 4,
-    content: "La presión dual es una técnica que obliga a tu oponente a tomar decisiones difíciles. Aprende cuándo y cómo aplicarla efectivamente."
+    stepsCount: 4,
+    keyPoints: ["Timing correcto", "Gestión de elixir", "Presión constante"],
+    tips: ["Ataca cuando tengas ventaja", "Usa tropas baratas"],
+    createdAt: new Date().toISOString()
   },
   {
-    id: 8,
+    id: "8",
     title: "Ciclo de cartas: Domina el tempo del juego",
     description: "Entiende cómo funciona el ciclo de cartas y úsalo a tu favor. Aprende a manipular tu mazo para tener siempre las cartas que necesitas.",
     image: "https://purewall.fr/wp-content/uploads/2025/10/Gemini_Generated_Image_k3pkklk3pkklk3pk-543532.webp",
     difficulty: "Intermedio",
     duration: "7 min",
-    steps: 5,
-    content: "El ciclo de cartas determina qué cartas tendrás disponibles. Dominar esta mecánica te permite planificar jugadas con varios turnos de anticipación."
+    stepsCount: 5,
+    keyPoints: ["Ciclo rápido", "Cartas clave", "Planificación"],
+    tips: ["Usa cartas baratas para ciclar", "Memoriza tu orden"],
+    createdAt: new Date().toISOString()
   },
   {
-    id: 9,
+    id: "9",
     title: "Hechizos predictivos: Adelántate a tu rival",
     description: "Los hechizos predictivos pueden cambiar el curso de una batalla. Aprende cuándo arriesgar y cuándo esperar para obtener el máximo valor.",
     image: "https://objetos-xlk.estaticos-marca.com/uploads/2025/12/02/692eb57767c27.jpeg",
     difficulty: "Avanzado",
     duration: "5 min",
-    steps: 3,
-    content: "Los hechizos predictivos requieren experiencia y lectura del oponente. Cuando se ejecutan correctamente, pueden ganar partidas instantáneamente."
+    stepsCount: 3,
+    keyPoints: ["Lectura del oponente", "Timing perfecto", "Riesgo calculado"],
+    tips: ["Observa patrones", "No abuses de esta técnica"],
+    createdAt: new Date().toISOString()
   }
 ];
 

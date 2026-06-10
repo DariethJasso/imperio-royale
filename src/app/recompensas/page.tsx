@@ -19,94 +19,85 @@ interface Reward {
 
 const rewardsFallback: Reward[] = [
   {
-    id: 1,
-    title: "Cofre Legendario Gratis",
-    description: "Canjea este código para obtener un cofre legendario con cartas épicas y legendarias garantizadas.",
-    type: "code",
-    value: "LEGEND2024FREE",
+    id: "1",
+    name: "Cofre Legendario Gratis",
+    type: "COFRES",
     image: "https://objetos-xlk.estaticos-marca.com/uploads/2025/12/02/692eb503ed9a6.jpeg",
-    expiryDate: "2024-12-31",
-    category: "COFRES"
+    manualCode: "LEGEND2024FREE",
+    expirationDate: "2024-12-31",
+    isActive: true
   },
   {
-    id: 2,
-    title: "10,000 de Oro",
-    description: "Usa este código para recibir 10,000 de oro instantáneamente en tu cuenta.",
-    type: "code",
-    value: "GOLD10K2024",
+    id: "2",
+    name: "10,000 de Oro",
+    type: "ORO",
     image: "https://purewall.fr/wp-content/uploads/2025/10/Gemini_Generated_Image_k3pkklk3pkklk3pk-543532.webp",
-    expiryDate: "2024-11-30",
-    category: "ORO"
+    manualCode: "GOLD10K2024",
+    expirationDate: "2024-11-30",
+    isActive: true
   },
   {
-    id: 3,
-    title: "Emote Exclusivo Rey Riendo",
-    description: "Escanea el código QR para desbloquear el emote exclusivo del Rey Riendo.",
-    type: "qr",
-    value: "https://link.clashroyale.com/emote/rey-riendo-2024",
+    id: "3",
+    name: "Emote Exclusivo Rey Riendo",
+    type: "EMOTES",
     image: "https://objetos-xlk.estaticos-marca.com/uploads/2025/12/02/692eb57767c27.jpeg",
-    expiryDate: "2024-12-15",
-    category: "EMOTES"
+    qrImage: "https://link.clashroyale.com/emote/rey-riendo-2024",
+    expirationDate: "2024-12-15",
+    isActive: true
   },
   {
-    id: 4,
-    title: "Gemas Gratis x500",
-    description: "Haz clic en el enlace para reclamar 500 gemas gratis en tu cuenta de Clash Royale.",
-    type: "link",
-    value: "https://link.clashroyale.com/gems/500free",
+    id: "4",
+    name: "Gemas Gratis x500",
+    type: "GEMAS",
     image: "https://objetos-xlk.estaticos-marca.com/uploads/2025/12/02/692eb503ed9a6.jpeg",
-    expiryDate: "2024-12-20",
-    category: "GEMAS"
+    link: "https://link.clashroyale.com/gems/500free",
+    expirationDate: "2024-12-20",
+    isActive: true
   },
   {
-    id: 5,
-    title: "Pase Royale Gratis 1 Mes",
-    description: "Código especial para obtener 1 mes de Pase Royale completamente gratis.",
-    type: "code",
-    value: "ROYALEPASS1M",
+    id: "5",
+    name: "Pase Royale Gratis 1 Mes",
+    type: "PASE ROYALE",
     image: "https://purewall.fr/wp-content/uploads/2025/10/Gemini_Generated_Image_k3pkklk3pkklk3pk-543532.webp",
-    expiryDate: "2024-11-25",
-    category: "PASE ROYALE"
+    manualCode: "ROYALEPASS1M",
+    expirationDate: "2024-11-25",
+    isActive: true
   },
   {
-    id: 6,
-    title: "Cofre Mágico x3",
-    description: "Escanea este QR para recibir 3 cofres mágicos directamente en tu cuenta.",
-    type: "qr",
-    value: "https://link.clashroyale.com/chest/magic-x3",
+    id: "6",
+    name: "Cofre Mágico x3",
+    type: "COFRES",
     image: "https://objetos-xlk.estaticos-marca.com/uploads/2025/12/02/692eb57767c27.jpeg",
-    expiryDate: "2024-12-10",
-    category: "COFRES"
+    qrImage: "https://link.clashroyale.com/chest/magic-x3",
+    expirationDate: "2024-12-10",
+    isActive: true
   },
   {
-    id: 7,
-    title: "Carta Legendaria Aleatoria",
-    description: "Usa este enlace para obtener una carta legendaria aleatoria de nivel 9.",
-    type: "link",
-    value: "https://link.clashroyale.com/card/legendary-random",
+    id: "7",
+    name: "Carta Legendaria Aleatoria",
+    type: "CARTAS",
     image: "https://objetos-xlk.estaticos-marca.com/uploads/2025/12/02/692eb503ed9a6.jpeg",
-    expiryDate: "2024-12-05",
-    category: "CARTAS"
+    link: "https://link.clashroyale.com/card/legendary-random",
+    expirationDate: "2024-12-05",
+    isActive: true
   },
   {
-    id: 8,
-    title: "50,000 de Oro + 100 Gemas",
-    description: "Código especial que incluye 50,000 de oro y 100 gemas como bonificación.",
-    type: "code",
-    value: "MEGA50K100G",
+    id: "8",
+    name: "50,000 de Oro + 100 Gemas",
+    type: "COMBO",
     image: "https://purewall.fr/wp-content/uploads/2025/10/Gemini_Generated_Image_k3pkklk3pkklk3pk-543532.webp",
-    expiryDate: "2024-12-25",
-    category: "COMBO"
+    manualCode: "MEGA50K100G",
+    expirationDate: "2024-12-25",
+    isActive: true
   },
   {
-    id: 9,
-    title: "Torre Exclusiva Temporada 56",
-    description: "Escanea el QR para desbloquear la skin exclusiva de torre de la Temporada 56.",
-    type: "qr",
-    value: "https://link.clashroyale.com/tower/season56",
+    id: "9",
+    name: "Torre Exclusiva Temporada 56",
+    type: "SKINS",
     image: "https://objetos-xlk.estaticos-marca.com/uploads/2025/12/02/692eb57767c27.jpeg",
-    expiryDate: "2024-11-30",
-    category: "SKINS"
+    qrImage: "https://link.clashroyale.com/tower/season56",
+    expirationDate: "2024-11-30",
+    isActive: true
   }
 ];
 

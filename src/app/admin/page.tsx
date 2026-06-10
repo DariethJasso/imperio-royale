@@ -304,11 +304,11 @@ export default function AdminPage() {
         title: item.title,
         description: item.description,
         image: item.image,
-        category: "category" in item ? item.category : "",
-        difficulty: "difficulty" in item ? item.difficulty : "Intermedio",
+        category: "category" in item ? (item.category as string) : "",
+        difficulty: "difficulty" in item ? (item.difficulty as string) : "Intermedio",
         content: item.content,
         duration: item.duration,
-        steps: "steps" in item ? item.steps : 5,
+        steps: "steps" in item ? (item.steps as number) : 5,
         featured: false,
       });
     }
